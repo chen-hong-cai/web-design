@@ -3,5 +3,6 @@ import vue from '@vitejs/plugin-vue'
 
 export default defineConfig({
   plugins: [vue()],
-  base: '/web-design/sifei-zixingche/vite-project/',
+  base: '/web-design/sifei-zixingche/vite-project/dist/'
+
 })
