@@ -1,8 +1,6 @@
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
-
 export default defineConfig({
   plugins: [vue()],
-  base: '/web-design/sifei-zixingche/vite-project/dist/'
-
+  base: '/web-design/'
 })
