@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "长岗死飞 闪电款",
+    "price": 899,
+    "img": "/images/bike1.jpg",
+    "desc": "轻量化车架，竞速级配置"
+  },
+  {
+    "id": 2,
+    "name": "长岗死飞 复古款",
+    "price": 799,
+    "img": "/images/bike2.jpg",
+    "desc": "复古配色，城市通勤首选"
+  }
+]

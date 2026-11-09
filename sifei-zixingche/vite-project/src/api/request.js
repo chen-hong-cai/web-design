@@ -2,7 +2,7 @@ import axios from 'axios'
 
 // 模拟商品和博客数据接口
 const request = axios.create({
-  baseURL: '/mock', // 本地Mock目录
+  baseURL: './mock', // 本地Mock目录
   timeout: 5000
 })
 
