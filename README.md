@@ -5,7 +5,8 @@
 ## 🔗 在线预览
 | 作品 | 地址 |
 |---|---|
-| 个人简历主页 | https://chenhongcai.netlify.app/ |
+| 个人简历主页 https://chen-hong-cai.github.io/web-design/ |
+
 | 死飞自行车购物站（Vue3 + Vite） | https://chenhongcai.netlify.app/sifei-zixingche/vite-project/dist/ |
 
 ## 📁 项目结构
